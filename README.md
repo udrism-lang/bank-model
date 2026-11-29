@@ -1,5 +1,7 @@
 # Digital consumer lender: 5-year financial model
 
+> A learning project, built in October–November 2026 with Claude Code. Simplified; not professional advice.
+
 A transparent, scenario-based model of a **new digital bank** that offers savings deposits and unsecured consumer loans. Year 1 is funded by equity; from year 2, customer deposits fund the loan book. It answers the three questions a licence application, a board or an investor asks first:
 
 1. **When does the bank break even?**
